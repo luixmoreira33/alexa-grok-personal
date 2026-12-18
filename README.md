@@ -48,6 +48,11 @@ Edite `memory.md` com fatos de longo prazo. Configure `GITHUB_TOKEN` na skill.
    }
    ```
 
+## Account Linking (futuro)
+
+A estrutura básica está documentada em `ACCOUNT_LINKING.md`.  
+Não está ativa no código atual. A skill continua usando as variáveis de ambiente (uso pessoal).
+
 ## Configuração rápida da skill
 
 1. Crie skill Alexa-hosted (Python), locale **Portuguese (BR)**.
