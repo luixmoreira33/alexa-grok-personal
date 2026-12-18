@@ -1,0 +1,56 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "grok",
+      "intents": [
+        {
+          "name": "QueryIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "{query}",
+            "me diga {query}",
+            "o que é {query}",
+            "explique {query}",
+            "como {query}",
+            "por que {query}",
+            "quando {query}",
+            "onde {query}",
+            "quem {query}"
+          ]
+        },
+        {
+          "name": "ClearIntent",
+          "samples": [
+            "limpar a conversa",
+            "limpar conversa",
+            "começar de novo",
+            "esquecer tudo",
+            "resetar"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}
